@@ -1,6 +1,13 @@
+import argparse
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description='Вычисляет метрики дополнительного теста.')
+    parser.add_argument('mode', choices=('classic', 'fixed', 'mixed'))
+    args = parser.parse_args()
+
 from original_functions import *
-import sys
-OUT=Path('reproduced_results/extension'); OUT.mkdir(parents=True, exist_ok=True)
+
+OUT=Path('reproduced_results/extension')
 # Independent subset not in the original 80-image evaluation.
 holdout=manifest.query("split=='test' and not selected").iloc[:40].copy()
 assert len(holdout)==40
@@ -50,6 +57,10 @@ def networks(which):
         if i%10==0:print('networks',i,flush=True);pd.DataFrame(rows).to_csv(OUT/f'holdout_{which}.csv',index=False)
     assert len(rows)==len(holdout)*2*3
 if __name__=='__main__':
+    OUT.mkdir(parents=True, exist_ok=True)
     holdout.to_csv(OUT/'holdout_manifest.csv',index=False)
     torch.set_num_threads(2)
-    classic() if sys.argv[1]=='classic' else networks(sys.argv[1])
+    if args.mode == 'classic':
+        classic()
+    else:
+        networks(args.mode)
