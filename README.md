@@ -12,8 +12,6 @@ python scripts/prepare_data.py --download
 jupyter lab main.ipynb
 ```
 
-В JupyterLab выполните `Kernel → Restart Kernel and Run All Cells`.
-
 BSDS500 скачивается отдельно и извлекается в `data/BSDS500`. Если автоматическая загрузка недоступна, скачайте [архив BSDS500](https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/BSR/BSR_bsds500.tgz) вручную и выполните:
 
 ```bash
