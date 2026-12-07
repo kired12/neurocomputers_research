@@ -1,0 +1,161 @@
+scenario,image_id,metric,global_best,local_best,disagree
+A: Gaussian,100007,psnr_db,CNN mixed,CNN mixed,False
+A: Gaussian,100007,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,100039,psnr_db,Винер,Винер,False
+A: Gaussian,100039,ssim,Винер,CNN mixed,True
+A: Gaussian,100099,psnr_db,CNN mixed,CNN mixed,False
+A: Gaussian,100099,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,10081,psnr_db,CNN mixed,Винер,True
+A: Gaussian,10081,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,101027,psnr_db,Винер,Винер,False
+A: Gaussian,101027,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,101084,psnr_db,Винер,CNN mixed,True
+A: Gaussian,101084,ssim,Винер,Винер,False
+A: Gaussian,102062,psnr_db,Винер,Винер,False
+A: Gaussian,102062,ssim,Винер,Винер,False
+A: Gaussian,103029,psnr_db,CNN mixed,CNN fixed,True
+A: Gaussian,103029,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,106005,psnr_db,CNN mixed,CNN mixed,False
+A: Gaussian,106005,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,107014,psnr_db,CNN mixed,CNN fixed,True
+A: Gaussian,107014,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,107045,psnr_db,CNN fixed,CNN fixed,False
+A: Gaussian,107045,ssim,CNN mixed,CNN fixed,True
+A: Gaussian,108004,psnr_db,Винер,Винер,False
+A: Gaussian,108004,ssim,Винер,Винер,False
+A: Gaussian,108036,psnr_db,Винер,Винер,False
+A: Gaussian,108036,ssim,CNN mixed,Винер,True
+A: Gaussian,108069,psnr_db,Винер,Винер,False
+A: Gaussian,108069,ssim,Винер,Винер,False
+A: Gaussian,109055,psnr_db,Винер,CNN fixed,True
+A: Gaussian,109055,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,112056,psnr_db,CNN mixed,CNN mixed,False
+A: Gaussian,112056,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,112090,psnr_db,CNN fixed,CNN fixed,False
+A: Gaussian,112090,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,117025,psnr_db,CNN fixed,CNN fixed,False
+A: Gaussian,117025,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,120003,psnr_db,Винер,Винер,False
+A: Gaussian,120003,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,120093,psnr_db,Винер,Винер,False
+A: Gaussian,120093,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,123057,psnr_db,CNN mixed,CNN fixed,True
+A: Gaussian,123057,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,128035,psnr_db,Винер,Винер,False
+A: Gaussian,128035,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,130014,psnr_db,CNN fixed,Винер,True
+A: Gaussian,130014,ssim,CNN mixed,Винер,True
+A: Gaussian,134067,psnr_db,Винер,CNN fixed,True
+A: Gaussian,134067,ssim,CNN fixed,Винер,True
+A: Gaussian,140088,psnr_db,Винер,Винер,False
+A: Gaussian,140088,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,14085,psnr_db,Винер,CNN mixed,True
+A: Gaussian,14085,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,14092,psnr_db,CNN mixed,CNN mixed,False
+A: Gaussian,14092,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,141012,psnr_db,Винер,Винер,False
+A: Gaussian,141012,ssim,Винер,Винер,False
+A: Gaussian,141048,psnr_db,Винер,Винер,False
+A: Gaussian,141048,ssim,Винер,Винер,False
+A: Gaussian,145059,psnr_db,Винер,Винер,False
+A: Gaussian,145059,ssim,Винер,Винер,False
+A: Gaussian,145079,psnr_db,Винер,CNN fixed,True
+A: Gaussian,145079,ssim,CNN mixed,Винер,True
+A: Gaussian,147077,psnr_db,Винер,Винер,False
+A: Gaussian,147077,ssim,CNN mixed,CNN fixed,True
+A: Gaussian,147080,psnr_db,Винер,Винер,False
+A: Gaussian,147080,ssim,Винер,Винер,False
+A: Gaussian,15011,psnr_db,Винер,Винер,False
+A: Gaussian,15011,ssim,CNN mixed,Винер,True
+A: Gaussian,15062,psnr_db,Винер,Винер,False
+A: Gaussian,15062,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,156054,psnr_db,Винер,Винер,False
+A: Gaussian,156054,ssim,CNN mixed,Винер,True
+A: Gaussian,157032,psnr_db,CNN mixed,CNN fixed,True
+A: Gaussian,157032,ssim,CNN mixed,CNN mixed,False
+A: Gaussian,157087,psnr_db,Винер,Винер,False
+A: Gaussian,157087,ssim,Винер,Винер,False
+A: Gaussian,159022,psnr_db,CNN mixed,Винер,True
+A: Gaussian,159022,ssim,CNN mixed,Винер,True
+A: Gaussian,16004,psnr_db,Винер,Винер,False
+A: Gaussian,16004,ssim,CNN mixed,CNN mixed,False
+B: Motion,100007,psnr_db,CNN mixed,CNN mixed,False
+B: Motion,100007,ssim,CNN mixed,CNN mixed,False
+B: Motion,100039,psnr_db,Винер,Винер,False
+B: Motion,100039,ssim,CNN mixed,CNN mixed,False
+B: Motion,100099,psnr_db,CNN mixed,CNN mixed,False
+B: Motion,100099,ssim,CNN mixed,CNN mixed,False
+B: Motion,10081,psnr_db,CNN mixed,CNN fixed,True
+B: Motion,10081,ssim,CNN mixed,CNN mixed,False
+B: Motion,101027,psnr_db,CNN fixed,CNN fixed,False
+B: Motion,101027,ssim,CNN mixed,CNN mixed,False
+B: Motion,101084,psnr_db,Винер,CNN fixed,True
+B: Motion,101084,ssim,CNN fixed,CNN fixed,False
+B: Motion,102062,psnr_db,CNN fixed,Винер,True
+B: Motion,102062,ssim,CNN fixed,CNN fixed,False
+B: Motion,103029,psnr_db,CNN mixed,CNN mixed,False
+B: Motion,103029,ssim,CNN mixed,CNN mixed,False
+B: Motion,106005,psnr_db,CNN mixed,Винер,True
+B: Motion,106005,ssim,CNN mixed,CNN mixed,False
+B: Motion,107014,psnr_db,CNN mixed,Винер,True
+B: Motion,107014,ssim,CNN mixed,CNN mixed,False
+B: Motion,107045,psnr_db,CNN mixed,Винер,True
+B: Motion,107045,ssim,CNN mixed,CNN fixed,True
+B: Motion,108004,psnr_db,Винер,Винер,False
+B: Motion,108004,ssim,Винер,Винер,False
+B: Motion,108036,psnr_db,CNN fixed,Винер,True
+B: Motion,108036,ssim,CNN mixed,Винер,True
+B: Motion,108069,psnr_db,Винер,Винер,False
+B: Motion,108069,ssim,CNN mixed,Винер,True
+B: Motion,109055,psnr_db,Винер,Винер,False
+B: Motion,109055,ssim,CNN mixed,CNN mixed,False
+B: Motion,112056,psnr_db,CNN mixed,CNN mixed,False
+B: Motion,112056,ssim,CNN mixed,CNN mixed,False
+B: Motion,112090,psnr_db,CNN mixed,Винер,True
+B: Motion,112090,ssim,CNN mixed,CNN mixed,False
+B: Motion,117025,psnr_db,CNN fixed,CNN fixed,False
+B: Motion,117025,ssim,CNN mixed,CNN fixed,True
+B: Motion,120003,psnr_db,Винер,Винер,False
+B: Motion,120003,ssim,CNN mixed,CNN mixed,False
+B: Motion,120093,psnr_db,CNN fixed,CNN fixed,False
+B: Motion,120093,ssim,CNN mixed,CNN mixed,False
+B: Motion,123057,psnr_db,CNN mixed,CNN mixed,False
+B: Motion,123057,ssim,CNN mixed,CNN mixed,False
+B: Motion,128035,psnr_db,CNN mixed,CNN fixed,True
+B: Motion,128035,ssim,CNN mixed,CNN mixed,False
+B: Motion,130014,psnr_db,CNN mixed,Винер,True
+B: Motion,130014,ssim,CNN mixed,CNN mixed,False
+B: Motion,134067,psnr_db,Винер,Винер,False
+B: Motion,134067,ssim,CNN fixed,CNN fixed,False
+B: Motion,140088,psnr_db,Винер,Винер,False
+B: Motion,140088,ssim,CNN mixed,CNN fixed,True
+B: Motion,14085,psnr_db,Винер,CNN mixed,True
+B: Motion,14085,ssim,CNN mixed,CNN mixed,False
+B: Motion,14092,psnr_db,CNN mixed,CNN mixed,False
+B: Motion,14092,ssim,CNN mixed,CNN mixed,False
+B: Motion,141012,psnr_db,Винер,CNN mixed,True
+B: Motion,141012,ssim,CNN fixed,CNN fixed,False
+B: Motion,141048,psnr_db,Винер,Винер,False
+B: Motion,141048,ssim,CNN mixed,Винер,True
+B: Motion,145059,psnr_db,Винер,Винер,False
+B: Motion,145059,ssim,CNN mixed,Винер,True
+B: Motion,145079,psnr_db,CNN fixed,CNN fixed,False
+B: Motion,145079,ssim,CNN fixed,CNN fixed,False
+B: Motion,147077,psnr_db,Винер,Винер,False
+B: Motion,147077,ssim,CNN mixed,Винер,True
+B: Motion,147080,psnr_db,Винер,CNN fixed,True
+B: Motion,147080,ssim,CNN mixed,CNN fixed,True
+B: Motion,15011,psnr_db,CNN fixed,Винер,True
+B: Motion,15011,ssim,CNN mixed,CNN fixed,True
+B: Motion,15062,psnr_db,Винер,Винер,False
+B: Motion,15062,ssim,CNN mixed,CNN mixed,False
+B: Motion,156054,psnr_db,CNN mixed,Винер,True
+B: Motion,156054,ssim,CNN mixed,CNN fixed,True
+B: Motion,157032,psnr_db,CNN mixed,Винер,True
+B: Motion,157032,ssim,CNN mixed,CNN mixed,False
+B: Motion,157087,psnr_db,Винер,Винер,False
+B: Motion,157087,ssim,CNN mixed,CNN mixed,False
+B: Motion,159022,psnr_db,CNN mixed,CNN fixed,True
+B: Motion,159022,ssim,CNN mixed,CNN mixed,False
+B: Motion,16004,psnr_db,Винер,Винер,False
+B: Motion,16004,ssim,CNN mixed,CNN mixed,False

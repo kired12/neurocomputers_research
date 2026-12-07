@@ -1,0 +1,13 @@
+{
+  "train_mse_max_diff": 0.0,
+  "val_mse_max_diff": 0.0,
+  "weight_max_diff": 0.0,
+  "holdout_n": 40,
+  "holdout_rows": 1440,
+  "mismatch_rows": 400,
+  "visual_rows": 24,
+  "validation_grid_max_diff": {
+    "psnr_db": 0.0,
+    "ssim": 0.0
+  }
+}

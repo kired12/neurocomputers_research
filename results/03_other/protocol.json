@@ -1,0 +1,54 @@
+{
+  "status": "Exploratory extension specified after original results, before new computations",
+  "holdout": "120 previously unselected BSDS500 test files; prior access cannot be independently ruled out",
+  "training": {
+    "seed": 42,
+    "max_epochs": 40,
+    "patience": 8,
+    "min_delta": 1e-05,
+    "fixed_noise": [
+      0.05
+    ],
+    "mixed_noise": [
+      0.025,
+      0.05,
+      0.1
+    ],
+    "selection": "common validation patch MSE, mean of three noise levels"
+  },
+  "wiener": {
+    "gaussian_assumed_sigma": [
+      1,
+      1.5,
+      2,
+      2.5,
+      3
+    ],
+    "motion_assumed_length": [
+      5,
+      7,
+      9,
+      11,
+      13
+    ],
+    "noise_sigma": 0.05,
+    "balance": "unchanged"
+  },
+  "evaluation": {
+    "noise": [
+      0.025,
+      0.05,
+      0.1
+    ],
+    "metrics": [
+      "PSNR",
+      "SSIM"
+    ],
+    "local": "central 128x128; absolute error on lowest/highest gradient quintiles of original; gradient MAE",
+    "bootstrap": "paired by image, 10000 resamples, seed 2026; descriptive intervals"
+  },
+  "visual": "original test: median Wiener gain, extreme CNN minus Gaussian PSNR, negative Gaussian gain, discordant pair; no human survey",
+  "scope_amendment": "Computational budget adjustment made before inspecting new holdout metric values: first 40 IDs in lexically sorted previously unselected test manifest; 80 remaining held in reserve. Original 120 scope retained as optional expansion. Existing process may have calculated extra rows, excluded from analysis.",
+  "holdout_count": 40,
+  "holdout_order": "lexicographic order of filenames in original manifest"
+}

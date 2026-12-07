@@ -1,0 +1,16 @@
+# Датасет и архив загрузки
+data/BSDS500/
+BSR_bsds500.tgz
+BSR_bsds500.part
+
+# Результаты повторного запуска
+reproduced_results/
+
+# Окружение и временные файлы
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.tmp
+*.part
+.DS_Store

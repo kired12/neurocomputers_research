@@ -1,0 +1,7 @@
+scenario,method,+ / +,+ / −,− / +,− / −,Равенство
+A: Gaussian,CNN,80,0,0,0,0
+A: Gaussian,Винер,80,0,0,0,0
+A: Gaussian,Гаусс,80,0,0,0,0
+B: Motion,CNN,80,0,0,0,0
+B: Motion,Винер,80,0,0,0,0
+B: Motion,Гаусс,80,0,0,0,0

@@ -1,0 +1,49 @@
+{
+  "seed": 42,
+  "noise_sigma": 0.05,
+  "blur_sigma": 2.0,
+  "gaussian_size": 13,
+  "motion_length": 9,
+  "pad": 16,
+  "validation_size": 24,
+  "test_size": 80,
+  "gaussian_grid": [
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.6,
+    2.0
+  ],
+  "wiener_grid": [
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.2,
+    0.3,
+    0.6,
+    1.0,
+    3.0
+  ],
+  "patch_size": 64,
+  "patches_per_image": 2,
+  "epochs": 20,
+  "best_epoch": 20,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "device": "cpu",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-image": "0.26.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "Pillow": "12.3.0",
+    "torch": "2.10.0+cpu"
+  },
+  "weights_sha256": "cb907cb73f5c49cec2df237e1655cb1059863d21f7428306ce7beb0b1802680b"
+}
